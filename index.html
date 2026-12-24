@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1220">
+  <meta name="description" content="Yapay zekâ ajanları için MRT Motion 2D animasyon uygulaması.">
+  <title>MRT Motion · Ajanlar için animasyon</title>
+  <link rel="icon" href="assets/mrt-mark.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="MRT Motion ana sayfa">
+        <img src="assets/mrt-mark.png" alt="" width="44" height="44">
+        <span class="brand-name">MRT <span>Motion</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <a href="#nasil-calisir">Nasıl çalışır?</a>
+        <a href="#test-sonucu">Test sonucu</a>
+        <a class="nav-cta" href="#test-sonucu">
+          Demoyu aç
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-background" aria-hidden="true">
+        <video class="hero-background-video" src="assets/walk-bg.mp4" autoplay muted loop playsinline preload="auto" tabindex="-1"></video>
+      </div>
+      <div class="hero-copy reveal">
+        <h1>Ajanlar tarif etsin.<br><span>MRT Motion canlandırır.</span></h1>
+        <p class="hero-lead">Sıfırdan elle animasyon gerekmez.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#test-sonucu">
+            Demoyu aç
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <button class="button button-ghost download-soon" type="button" disabled aria-disabled="true" title="Yakında">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>
+            İndir · Yakında...
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="nasil-calisir">
+      <div class="section-heading reveal"><h2>Nasıl çalışır?</h2></div>
+      <ol class="mini-steps reveal">
+        <li><span>01</span><div><strong>MCP sunucusu bağla</strong><small>Antigravity · Codex · Claude Code</small></div></li>
+        <li><span>02</span><div><strong>Yapay zekaya yaz</strong><small>Sahneyi tarif et</small></div></li>
+        <li><span>03</span><div><strong>Animasyonu al</strong><small>Otomatik üretilsin</small></div></li>
+      </ol>
+    </section>
+
+    <section class="section result-section" id="test-sonucu">
+      <div class="section-heading reveal"><h2>Test sonucu</h2></div>
+      <div class="result-panel result-panel-simple reveal">
+        <div class="result-video">
+          <video controls preload="none" playsinline poster="assets/kulubede-poster-web.jpg" aria-label="Test sonucu videosu">
+            <source src="assets/kulubede-web.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
