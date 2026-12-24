@@ -28,6 +28,33 @@
     });
   }
 
+  const siteHeader = document.querySelector('.site-header');
+  const headerBrand = document.querySelector('.header-brand-name');
+  let headerWasScrolled = null;
+  let headerFrame = null;
+
+  const updateHeader = () => {
+    if (!siteHeader) return;
+    const scrolled = window.scrollY > 32;
+    siteHeader.classList.toggle('is-scrolled', scrolled);
+    if (scrolled) closeMenu();
+    if (headerWasScrolled === true && !scrolled && headerBrand) {
+      headerBrand.classList.remove('alpha-play');
+      void headerBrand.offsetWidth;
+      headerBrand.classList.add('alpha-play');
+    }
+    headerWasScrolled = scrolled;
+    headerFrame = null;
+  };
+
+  const requestHeaderUpdate = () => {
+    if (headerFrame !== null) return;
+    headerFrame = requestAnimationFrame(updateHeader);
+  };
+
+  window.addEventListener('scroll', requestHeaderUpdate, { passive: true });
+  updateHeader();
+
   const revealItems = document.querySelectorAll('.reveal');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
